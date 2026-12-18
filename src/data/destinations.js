@@ -1,0 +1,268 @@
+export const DESTINATIONS = [
+  {
+    id: 'lalibela',
+    index: '01',
+    name: 'Lalibela',
+    nativeName: 'ላሊበላ',
+    subtitle: 'The Monolithic Rock-Hewn Sanctuary',
+    location: 'Amhara Highlands, Lasta',
+    circuit: 'Northern Historic Circuit',
+    coordinates: '12°01\'54" N, 39°02\'28" E',
+    lat: 12.0317,
+    lng: 39.0411,
+    elevation: '2,500 m',
+    era: 'Late 12th – Early 13th Century',
+    unescoYear: '1978',
+    image: '/images/dest-lalibela.jpg',
+    shortDescription:
+      'Eleven medieval monolithic churches chiseled directly downward from living red volcanic scoria beneath the Lasta mountain plateau.',
+    historicalSignificance:
+      'Commissioned under King Gebre Mesqel Lalibela of the Zagwe Dynasty as a sacred New Jerusalem, these subterranean sanctuaries represent one of humanity’s most extraordinary feats of subtractive stone engineering.',
+    journeyNarrative:
+      'Descending into a 25-meter sunken pit carved straight into living red volcanic rock, Bete Giyorgis emerges as a single cruciform monolith crowned by three nested crosses.',
+    architecturalNotes:
+      'Carved top-down from single geological strata without mortar, timber beams, or added masonry. Roofs lie flush with surrounding highland terrain, pierced by drainage channels and symbolic Aksumite window reliefs.',
+    highlights: [
+      'Bete Giyorgis monolithic cruciform sanctuary & nested triple-cross roof',
+      'Subterranean excavated courtyard, access ramp & perimeter drainage channels',
+      'Living liturgical pilgrimage tradition continuous since the 1200s',
+    ],
+    threeConfig: {
+      modelUrl: '/models/lalibela/bete-giyorgis.glb',
+      dracoEnabled: true,
+      targetSpan: 12.5,
+      scale: 1,
+      plateRotation: [0, 0.35, 0],
+      cameraArc: [
+        { pos: [6.8, 8.2, 8.4], target: [0, 1.05, 0] },
+        { pos: [-6.4, 7.2, 8.0], target: [0, 0.95, 0] },
+        { pos: [7.6, 8.4, -7.8], target: [0, 1.05, 0] },
+      ],
+      sunOffset: [10, 14, 8],
+      accentColor: '#C89D54',
+      fogColor: '#261813',
+      skyColor: '#2B1B15',
+      keyLightColor: '#FFE0B2',
+      rimLightColor: '#C46442',
+      lightingMood: 'Red Volcanic Tuff Dawn',
+      modelNote: 'Custom historically informed 3D model • Poly Haven CC0 stone PBR',
+    },
+  },
+  {
+    id: 'aksum',
+    index: '02',
+    name: 'Aksum',
+    nativeName: 'አክሱም',
+    subtitle: 'Heart of the Ancient Aksumite Empire',
+    location: 'Tigray Plateau, Northern Ethiopia',
+    circuit: 'Northern Historic Circuit',
+    coordinates: '14°07\'49" N, 38°43\'07" E',
+    lat: 14.1303,
+    lng: 38.7186,
+    elevation: '2,131 m',
+    era: '1st – 8th Century CE',
+    unescoYear: '1980',
+    image: '/images/dest-aksum.jpg',
+    shortDescription:
+      'Towering carved granite monoliths marking the royal necropolis of an empire that linked Rome, Persia, and the Red Sea trade.',
+    historicalSignificance:
+      'Capital of the Kingdom of Aksum—ranked by contemporary chroniclers alongside Rome, Persia, and China—where early gold coinage, Ge’ez epigraphy, and monolithic stelae architecture flourished.',
+    journeyNarrative:
+      'Across the Tigray archaeological plateau, towering carved granite obelisks etched with multi-story Aksumite palace facades and false doors rise beside fractured fragments of the fallen Great Stele.',
+    architecturalNotes:
+      'Quarried from nepheline syenite granite miles away and carved with false doors, timber-beam ends, and recessed windows celebrating multi-tiered Aksumite royal palaces.',
+    highlights: [
+      'Monumental standing King Ezana Stele carved with multi-story registers',
+      'Signature Aksumite false doors, monkey-head beam projections & crescent apex',
+      'Shattered granite sections of the Great Stele across the terraced plaza',
+    ],
+    threeConfig: {
+      modelUrl: '/models/aksum/aksum-stelae.glb',
+      dracoEnabled: true,
+      targetSpan: 12.5,
+      scale: 1,
+      plateRotation: [0, -0.25, 0],
+      cameraArc: [
+        { pos: [7.6, 4.2, 10.6], target: [0, 2.25, 0] },
+        { pos: [-6.4, 5.2, 9.8], target: [0, 2.45, 0] },
+        { pos: [7.4, 6.8, -8.8], target: [0, 2.15, 0] },
+      ],
+      sunOffset: [-10, 15, 10],
+      accentColor: '#DFC086',
+      fogColor: '#222128',
+      skyColor: '#27262E',
+      keyLightColor: '#FFF0D0',
+      rimLightColor: '#8CA0BD',
+      lightingMood: 'Highland Granite Chiaroscuro',
+      modelNote: 'Custom historically informed 3D model • Poly Haven CC0 granite PBR',
+    },
+  },
+  {
+    id: 'gondar',
+    index: '03',
+    name: 'Gondar',
+    nativeName: 'ጎንደር',
+    subtitle: 'Imperial Castles of Fasil Ghebbi',
+    location: 'Amhara Region, North of Lake Tana',
+    circuit: 'Northern Historic Circuit',
+    coordinates: '12°36\'29" N, 37°28\'11" E',
+    lat: 12.6081,
+    lng: 37.4697,
+    elevation: '2,133 m',
+    era: '17th – 18th Century',
+    unescoYear: '1979',
+    image: '/images/dest-gondar.jpg',
+    shortDescription:
+      'A walled imperial compound of basalt fortresses, vaulted banquet halls, and domed pavilions crowning the Gondarine Renaissance.',
+    historicalSignificance:
+      'Established by Emperor Fasilides in 1636 as Ethiopia’s first permanent imperial capital since Aksum, fostering an enduring synthesis of Aksumite, Baroque, and Islamic architectural traditions.',
+    journeyNarrative:
+      'Inside a walled royal compound above Lake Tana, Emperor Fasilides’ dark basalt fortress rises with crenellated parapets, arched galleries, and iconic egg-domed corner turrets.',
+    architecturalNotes:
+      'Constructed with dressed dark basalt set in lime mortar, crowned by crenellated parapets, exterior stone staircases, arched doorways, and stepped cupola pavilion domes.',
+    highlights: [
+      'Palace of Emperor Fasilides & four egg-domed cylindrical corner towers',
+      'Crenellated basalt ramparts, exterior ceremonial stairway & belvedere',
+      'Enduring architectural synthesis of the 17th-century Gondarine Renaissance',
+    ],
+    threeConfig: {
+      modelUrl: '/models/gondar/fasil-ghebbi.glb',
+      dracoEnabled: true,
+      targetSpan: 13.0,
+      scale: 1,
+      plateRotation: [0, 0.2, 0],
+      cameraArc: [
+        { pos: [7.8, 5.6, 9.6], target: [0, 1.35, 0] },
+        { pos: [-7.4, 4.8, 9.0], target: [0, 1.45, 0] },
+        { pos: [7.6, 6.4, -8.8], target: [0, 1.35, 0] },
+      ],
+      sunOffset: [12, 13, 8],
+      accentColor: '#C89D54',
+      fogColor: '#1A222B',
+      skyColor: '#1F2833',
+      keyLightColor: '#E5EEF8',
+      rimLightColor: '#D6AA62',
+      lightingMood: 'Misty Highland Twilight',
+      modelNote: 'Custom historically informed 3D model • Poly Haven CC0 masonry PBR',
+    },
+  },
+  {
+    id: 'harar-jugol',
+    index: '04',
+    name: 'Harar Jugol',
+    nativeName: 'ሐረር ጁጎል',
+    subtitle: 'The Fortified Citadel of Living Heritage',
+    location: 'Harari Region, Eastern Escarpment',
+    circuit: 'Eastern Citadel',
+    coordinates: '09°18\'39" N, 42°07\'41" E',
+    lat: 9.3108,
+    lng: 42.1281,
+    elevation: '1,885 m',
+    era: '13th – 16th Century',
+    unescoYear: '2006',
+    image: '/images/dest-harar.jpg',
+    shortDescription:
+      'A labyrinthine coral-stone walled city housing 82 historic mosques, vibrant courtyard residences, and centuries of manuscript scholarship.',
+    historicalSignificance:
+      'Fortified in the 16th century by Emir Nur ibn Mujahid with five monumental gates, Harar Jugol became an illustrious crossroads of Islamic learning, coffee commerce, and Harari artisanal craft.',
+    journeyNarrative:
+      'Passing through a fortified coral-stone Jugol gatehouse, narrow cobblestone lanes wind between ochre, terracotta, and turquoise limewashed Ge Gar townhouses glowing in amber dusk.',
+    architecturalNotes:
+      'Distinctive Ge Gar traditional townhouses arranged around shared courtyards, built from porous coral stone bound with clay and finished in luminous natural pigments.',
+    highlights: [
+      'Fortified coral-stone Jugol gatehouse (Bari) with bastion towers & carved gates',
+      'Narrow cobblestone alleyways lined with pigmented ochre & turquoise Ge Gar facades',
+      '16th-century urban fabric recognized as a living heritage citadel',
+    ],
+    threeConfig: {
+      modelUrl: '/models/harar/harar-jugol.glb',
+      dracoEnabled: true,
+      targetSpan: 13.5,
+      scale: 1,
+      plateRotation: [0, 0.12, 0],
+      cameraArc: [
+        { pos: [5.4, 4.2, 10.6], target: [0, 0.45, -0.4] },
+        { pos: [-3.4, 3.4, 8.8], target: [0, 0.4, -1.6] },
+        { pos: [6.4, 5.6, -8.2], target: [0, 0.55, -0.8] },
+      ],
+      sunOffset: [-9, 10, 10],
+      accentColor: '#DF9F57',
+      fogColor: '#291B12',
+      skyColor: '#2E1E14',
+      keyLightColor: '#FFC98A',
+      rimLightColor: '#5BA098',
+      lightingMood: 'Lantern Ochre Dusk',
+      modelNote: 'Custom historically informed 3D model • Poly Haven CC0 coral/plaster PBR',
+    },
+  },
+  {
+    id: 'tiya',
+    index: '05',
+    name: 'Tiya',
+    nativeName: 'ጢያ',
+    subtitle: 'Enigmatic Megaliths of the Southern Rift',
+    location: 'Gurage Zone, Central Ethiopia',
+    circuit: 'Southern Megalithic Corridor',
+    coordinates: '08°26\'05" N, 38°36\'43" E',
+    lat: 8.4347,
+    lng: 38.6119,
+    elevation: '2,120 m',
+    era: '12th – 14th Century (Prehistoric Tradition)',
+    unescoYear: '1980',
+    image: '/images/dest-tiya.jpg',
+    shortDescription:
+      'Thirty-six sculpted volcanic monoliths bearing mysterious sword reliefs and geometric emblems across a quiet highland burial field.',
+    historicalSignificance:
+      'The most celebrated cluster among more than 160 archaeological megalithic sites in the Soddo region, preserving testimonies of an ancient megalithic culture along Ethiopia’s Rift Valley.',
+    journeyNarrative:
+      'Along a quiet Rift Valley meadow ridge, weathered dark basalt monoliths stand in ancient alignment—sculpted in low relief with upright ceremonial swords and enigmatic branched glyphs.',
+    architecturalNotes:
+      'Upright trachytic basalt monoliths sculpted in low relief with upright ceremonial swords, ringed geometric disks, and funerary stone cairn circles.',
+    highlights: [
+      'Basalt stelae engraved with rows of upright ceremonial sword reliefs',
+      'Iconic branched geometric emblem & ringed disk funerary carvings',
+      'Gateway archaeological alignment along the Great Rift Valley',
+    ],
+    threeConfig: {
+      modelUrl: '/models/tiya/tiya-stelae.glb',
+      dracoEnabled: true,
+      targetSpan: 14.5,
+      scale: 1,
+      plateRotation: [0, -0.15, 0],
+      cameraArc: [
+        { pos: [5.4, 2.6, 7.6], target: [0, 0.2, 0] },
+        { pos: [-4.6, 2.1, 6.4], target: [0, 0.2, 0] },
+        { pos: [5.6, 3.4, -6.2], target: [0, 0.15, 0] },
+      ],
+      sunOffset: [10, 8, 9],
+      accentColor: '#C89D54',
+      fogColor: '#212217',
+      skyColor: '#26281B',
+      keyLightColor: '#FFD791',
+      rimLightColor: '#7C8F5F',
+      lightingMood: 'Rift Valley Amber Sunset',
+      modelNote: 'Custom historically informed 3D model • Poly Haven CC0 basalt/meadow PBR',
+    },
+  },
+];
+
+export const MAP_CAPITAL_REFERENCE = {
+  id: 'addis-ababa',
+  name: 'Addis Ababa',
+  subtitle: 'Highland Cultural Gateway',
+  coordinates: '09°01\'48" N, 38°44\'24" E',
+  lat: 9.03,
+  lng: 38.74,
+  elevation: '2,355 m',
+};
+
+export const CIRCUIT_FILTERS = [
+  'All Destinations',
+  'Northern Historic Circuit',
+  'Eastern Citadel',
+  'Southern Megalithic Corridor',
+];
+
+export function getDestinationById(id) {
+  return DESTINATIONS.find((dest) => dest.id === id) || DESTINATIONS[0];
+}
